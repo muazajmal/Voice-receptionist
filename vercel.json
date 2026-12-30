@@ -1,4 +1,8 @@
 {
+  "redirects": [
+    { "source": "/", "destination": "https://sara-new-frontend.vercel.app/", "permanent": false },
+    { "source": "/index.html", "destination": "https://sara-new-frontend.vercel.app/", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/(.*)",
